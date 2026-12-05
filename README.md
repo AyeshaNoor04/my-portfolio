@@ -2,11 +2,11 @@
 
 A clean, modern, and responsive personal portfolio website built to showcase my frontend development projects, technical skills, and web design work.
 
-🔗 **Live Demo:** [https://ayesha-noor-portfolio.vercel.app/](https://ayesha-noor-portfolio.vercel.app/)
+ **Live Demo:** [https://ayesha-noor-portfolio.vercel.app/](https://ayesha-noor-portfolio.vercel.app/)
 
 ---
 
-## ✨ Features
+##  Features
 
 - **Responsive Design:** Fully optimized for desktop, tablet, and mobile screens.
 - **Clean & Modern UI:** Minimalist dark-themed aesthetic with smooth navigation and structured layouts.
@@ -15,7 +15,7 @@ A clean, modern, and responsive personal portfolio website built to showcase my 
 
 ---
 
-## 🛠️ Tech Stack
+##  Tech Stack
 
 - **HTML5** — Semantic structure
 - **CSS3** — Custom styling, Flexbox, Grid & animations
@@ -24,7 +24,7 @@ A clean, modern, and responsive personal portfolio website built to showcase my 
 
 ---
 
-## 🚀 Getting Started
+##  Getting Started
 
 To run this project locally on your machine:
 
